@@ -1,6 +1,6 @@
-## I'm Paulo Ruzanovsky, a Senior Data Engineer based in Santa Catarina, Brazil.
+## I'm Paulo Ruzanovsky, a Senior S&OP Analyst based in Santa Catarina, Brazil.
 
-I’m currently working as a Data Engineer at Nidec GA, developing personal projects, improving my [portfolio](https://pauloruzanovsky.netlify.app/) and learning every day.
+I’m currently working as S&OP Analyst Nidec GA, developing personal projects, improving my [portfolio](https://pauloruzanovsky.netlify.app/) and learning every day.
 
 ## 🛠 Skills
 Excel, Python, SQL, Power BI, Tableau, Qlik, AWS, Azure, GCP, MERN Stack (Mongo, Express, React, Node), NextJS, Firebase
